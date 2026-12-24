@@ -48,3 +48,6 @@
     #061a35 100%
   );
 }
+.hero__track--no-transition {
+  transition: none;
+}
