@@ -1,13 +1,14 @@
 
 .hero {
-  position: relative;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: 70vh;
-  min-height: 480px;
+  height: 100%;
   background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  z-index: 0;
 }
 
 .hero__overlay {
@@ -16,15 +17,8 @@
   background: linear-gradient(
     to bottom,
     rgba(3, 12, 25, 0.08) 0%,
-    rgba(3, 12, 25, 0.12) 45%,
-    rgba(6, 26, 53, 0.75) 75%,
+    rgba(3, 12, 25, 0.12) 35%,
+    rgba(3, 12, 25, 0.65) 65%,
     #061a35 100%
   );
-}
-
-@media (max-width: 600px) {
-  .hero {
-    height: 65vh;
-    min-height: 420px;
-  }
 }

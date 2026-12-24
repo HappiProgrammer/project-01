@@ -1,0 +1,27 @@
+
+.live-content {
+  position: absolute;
+  z-index: 3;
+  top: 69%;
+  left: 0;
+  width: 100%;
+  padding: 0 45px 0 125px;
+  color: #ffffff;
+}
+
+.live-content__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.live-content__list {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.live-content__card {
+  height: 105px;
+}
