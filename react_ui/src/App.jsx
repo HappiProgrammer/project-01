@@ -1,25 +1,14 @@
-import { useState, Fragment } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
 import Header from "./components/Header/Header";
+import "./App.css";
 
 function App() {
-
   return (
-    <Fragment>
-      <main className="tv-interface">
-        <Header
-          backgroundImage="/images/tv-background.jpg"
-          time="12:07"
-          wifiConnected={true}
-        />
+    <main className="tv-interface">
+      <Header />
 
+      <section className="tv-interface__content">
 
-      </main>
-    </Fragment>
-  )
+      </section>
+    </main>
+  );
 }
-
-export default App
