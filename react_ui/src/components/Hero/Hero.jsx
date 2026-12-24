@@ -16,7 +16,6 @@ function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [transitionEnabled, setTransitionEnabled] = useState(true);
 
-  // Move to the next image every 4 seconds.
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentIndex((previousIndex) => previousIndex + 1);
@@ -25,7 +24,6 @@ function Hero() {
     return () => clearInterval(interval);
   }, []);
 
-  // Reset to the first image after the duplicate slide.
   useEffect(() => {
     if (currentIndex !== backgrounds.length) return;
 
@@ -54,11 +52,18 @@ function Hero() {
         }}
       >
         {slides.map((image, index) => (
-          <div
-            className="hero__slide"
-            key={index}
-            style={{ backgroundImage: `url(${image})` }}
-          />
+          <div className="hero__slide" key={index}>
+            <div
+              className="hero__slide-background"
+              style={{ backgroundImage: `url(${image})` }}
+            />
+
+            <img
+              src={image}
+              alt=""
+              className="hero__slide-image"
+            />
+          </div>
         ))}
       </div>
 
