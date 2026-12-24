@@ -1,43 +1,50 @@
 .tv-header {
+    position: relative;
     width: 100%;
     height: 50vh;
-    position: relative;
+    min-height: 280px;
 
-    background-size: cover;
-    background-position: center;
     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 
     overflow: hidden;
 }
 
-/* Wi-Fi and time container */
-.tv-status {
+/* status indicator */
+.tv-header__status {
     position: absolute;
-    top: 20px;
-    right: 30px;
+    top: 24px;
+    right: 32px;
 
     display: flex;
     align-items: center;
-    gap: 12px;
+    justify-content: center;
+    gap: 10px;
 
-    padding: 8px 16px;
+    padding: 9px 16px;
 
-    background: rgba(20, 25, 40, 0.55);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    color: #ffffff;
+    background: rgba(12, 18, 32, .72);
 
-    border: 1px solid rgba(255, 255, 255, .15);
+    border: 1px solid rgba(255, 255, 2555, .16);
     border-radius: 50px;
 
-    color: #ffffff;
-    font-size: 13px;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+
+    z-index: 2;
+}
+
+.tv-header__wifi {
+    flex-shrink: 0;
+}
+
+.tv-header__time {
+    font-size: 14px;
     font-weight: 500;
-}
-
-.wifi-icon.connected, .wifi-icon.disconnected {
-    color: #ffffff;
-}
-
-.tv-time {
-    letter-spacing: .3px;
+    letter-spacing: .4px;
+    font-variant-numeric: tabular-nums;
 }
