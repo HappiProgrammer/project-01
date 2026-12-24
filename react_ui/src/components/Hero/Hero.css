@@ -1,38 +1,43 @@
 
 .hero {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  right: 0;
+  width: 50%;
   height: 100%;
   overflow: hidden;
   z-index: 0;
 }
 
-.hero__background {
-  position: absolute;
-  inset: 0;
-  width: 100%;
+.hero__track {
+  display: flex;
+  width: 400%;
+  height: 100%;
+  transition: transform 1.2s ease-in-out;
+}
+
+.hero__track--no-transition {
+  transition: none;
+}
+
+.hero__slide {
+  flex: 0 0 25%;
   height: 100%;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  opacity: 0;
-  transition: opacity 1.2s ease-in-out;
-}
-
-.hero__background--active {
-  opacity: 1;
 }
 
 .hero__overlay {
   position: absolute;
   inset: 0;
-  z-index: 1;
+  pointer-events: none;
+
   background: linear-gradient(
     to bottom,
-    rgba(3, 12, 25, 0.08) 0%,
-    rgba(3, 12, 25, 0.12) 35%,
-    rgba(3, 12, 25, 0.65) 65%,
+    rgba(3, 12, 25, 0.05) 0%,
+    rgba(3, 12, 25, 0.1) 40%,
+    rgba(3, 12, 25, 0.45) 75%,
     #061a35 100%
   );
 }

@@ -6,38 +6,63 @@ import discoveriesImage from "../../assets/images/backgrounds/discoveries.jpg";
 import dockImage from "../../assets/images/backgrounds/dock.jpg";
 import downloadImage from "../../assets/images/backgrounds/download.jpg";
 
-const backgroundImages = [
+const backgrounds = [
   discoveriesImage,
   dockImage,
   downloadImage,
 ];
 
 function Hero() {
-  const [activeBackground, setActiveBackground] = useState(0);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [transitionEnabled, setTransitionEnabled] = useState(true);
 
+  // Move to the next image every 4 seconds.
   useEffect(() => {
     const interval = setInterval(() => {
-      setActiveBackground((current) => 
-        (current + 1) % backgroundImages.length
-      );
+      setCurrentIndex((previousIndex) => previousIndex + 1);
     }, 4000);
 
     return () => clearInterval(interval);
   }, []);
 
+  // Reset to the first image after the duplicate slide.
+  useEffect(() => {
+    if (currentIndex !== backgrounds.length) return;
+
+    const resetTimer = setTimeout(() => {
+      setTransitionEnabled(false);
+      setCurrentIndex(0);
+
+      setTimeout(() => {
+        setTransitionEnabled(true);
+      }, 50);
+    }, 1200);
+
+    return () => clearTimeout(resetTimer);
+  }, [currentIndex]);
+
+  const slides = [...backgrounds, backgrounds[0]];
+
   return (
     <section className="hero" aria-label="Featured background">
-      {backgroundImages.map((image, index) => (
-        <div
-          key={image}
-          className={`hero__background ${
-            activeBackground === index ? "hero__background--active" : ""
-          }`}
-          style={{ backgroundImage: `url(${image})` }}
-        />
-      ))}
+      <div
+        className={`hero__track ${
+          transitionEnabled ? "" : "hero__track--no-transition"
+        }`}
+        style={{
+          transform: `translateX(-${currentIndex * 25}%)`,
+        }}
+      >
+        {slides.map((image, index) => (
+          <div
+            className="hero__slide"
+            key={index}
+            style={{ backgroundImage: `url(${image})` }}
+          />
+        ))}
+      </div>
 
-      <div className="hero__overlay"></div>
+      <div className="hero__overlay" />
     </section>
   );
 }
