@@ -1,18 +1,18 @@
 
 import "./LiveContent.css";
 
-import netflixImage from "../../assets/images/netflix.jpg";
-import youtubeImage from "../../assets/images/youtube.jpg";
-import canalImage from "../../assets/images/canal+.jpg";
-import primeImage from "../../assets/images/prime.jpg";
-import mtnImage from "../../assets/images/mtn.jpg";
-import dstvImage from "../../assets/images/dstv.jpg";
-import deezerImage from "../../assets/images/deezer.jpg";
-import spotifyImage from "../../assets/images/spotify.jpg";
-import vodImage from "../../assets/images/vod.jpg";
-import uefaImage from "../../assets/images/uefa.jpg";
-import newsImage from "../../assets/images/news.jpg";
-import redbullImage from "../../assets/images/redbull.jpg";
+import netflixImage from "../../assets/images/live-on-and-demand/netflix.jpg";
+import youtubeImage from "../../assets/images/live-on-and-demand/youtube.jpg";
+import canalImage from "../../assets/images/live-on-and-demand/canal+.jpg";
+import primeImage from "../../assets/images/live-on-and-demand/prime.jpg";
+import mtnImage from "../../assets/images/live-on-and-demand/mtn.jpg";
+import dstvImage from "../../assets/images/live-on-and-demand/dstv.jpg";
+import deezerImage from "../../assets/images/live-on-and-demand/deezer.jpg";
+import spotifyImage from "../../assets/images/live-on-and-demand/spotify.jpg";
+import vodImage from "../../assets/images/live-on-and-demand/vod.jpg";
+import uefaImage from "../../assets/images/live-on-and-demand/uefa.jpg";
+import newsImage from "../../assets/images/live-on-and-demand/news.jpg";
+import redbullImage from "../../assets/images/live-on-and-demand/redbull.jpg";
 
 const liveItems = [
   { id: 1, name: "Netflix", image: netflixImage },
