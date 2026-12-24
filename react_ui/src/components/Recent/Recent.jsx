@@ -1,16 +1,21 @@
 
 import "./Recent.css";
 
+import continueWatchingImage from "../../assets/images/recently-watched/continue-watching.jpg";
+import moviesImage from "../../assets/images/recently-watched/movies.jpg";
+import entertainmentImage from "../../assets/images/recently-watched/entertainment.jpg";
+import documentariesImage from "../../assets/images/recently-watched/documentaries.jpg";
+import seriesImage from "../../assets/images/recently-watched/series (1).jpg";
+import liveTvImage from "../../assets/images/recently-watched/live-tv.jpg";
 
 const recentItems = [
-  { id: 1, title: "Continue Watching", image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba" },
-  { id: 2, title: "Movies", image: "https://images.unsplash.com/photo-1440404653325-ab127d49abc1" },
-  { id: 3, title: "Entertainment", image: "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c" },
-  { id: 4, title: "Documentaries", image: "https://images.unsplash.com/photo-1478720568477-152d9b164e26" },
-  { id: 5, title: "Series", image: "https://images.unsplash.com/photo-1500530855697-b586d89ee3ee" },
-  { id: 6, title: "Discover", image: "https://images.unsplash.com/photo-1500534623283-312aade485b7" },
+  { id: 1, title: "Continue Watching", image: continueWatchingImage },
+  { id: 2, title: "Movies", image: moviesImage },
+  { id: 3, title: "Entertainment", image: entertainmentImage },
+  { id: 4, title: "Documentaries", image: documentariesImage },
+  { id: 5, title: "Series", image: seriesImage },
+  { id: 6, title: "Live TV", image: liveTvImage },
 ];
-
 
 function Recent() {
   return (
@@ -25,13 +30,12 @@ function Recent() {
           <article className="recent__card" key={item.id}>
             <img
               src={item.image}
-              alt=""
+              alt={item.title}
               className="recent__image"
             />
 
             <div className="recent__details">
               <h3>{item.title}</h3>
-              <p>{item.category}</p>
             </div>
           </article>
         ))}
