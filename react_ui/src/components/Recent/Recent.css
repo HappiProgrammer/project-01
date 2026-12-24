@@ -1,0 +1,113 @@
+
+.recent {
+  position: relative;
+  z-index: 2;
+  padding: 25px 45px 35px 125px;
+  margin-top: -35px;
+  color: #ffffff;
+}
+
+.recent__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.recent__heading h2 {
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.recent__heading span {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  cursor: pointer;
+}
+
+.recent__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.recent__card {
+  position: relative;
+  min-width: 0;
+  height: 155px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #142b48;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.recent__card:hover {
+  transform: scale(1.025);
+}
+
+.recent__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.recent__details {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 35px 15px 13px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+}
+
+.recent__details h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.recent__details p {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 900px) {
+  .recent {
+    padding-left: 90px;
+    padding-right: 25px;
+  }
+
+  .recent__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recent__card:last-child {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .recent {
+    padding: 20px 15px 35px;
+    margin-top: -20px;
+  }
+
+  .recent__heading h2 {
+    font-size: 18px;
+  }
+
+  .recent__list {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 10px;
+  }
+
+  .recent__card {
+    flex: 0 0 230px;
+    height: 135px;
+  }
+
+  .recent__card:last-child {
+    display: block;
+  }
+}
