@@ -1,28 +1,26 @@
 
 .recent {
-  position: absolute;
-  z-index: 3;
-  top: 40%;
-  left: 0;
+  position: relative;
   width: 100%;
-  padding: 0 45px 0 125px;
+  padding: 0 40px 0 125px;
   color: #ffffff;
 }
 
+
 .recent__heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
+
 
 .recent__list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 850px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .recent__card {
-  height: 150px;
+  height: 125px;
+  min-width: 0;
+  border-radius: 10px;
+  overflow: hidden;
 }
