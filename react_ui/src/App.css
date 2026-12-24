@@ -30,10 +30,15 @@ body {
 
 .tv-interface__content {
   position: absolute;
-  top: 43%;
   left: 0;
+  right: 0;
+  bottom: clamp(20px, 4vh, 40px);
+
+  display: flex;
+  flex-direction: column;
+  gap: clamp(18px, 2.5vh, 28px);
+
   width: 100%;
-  padding: 0;
   overflow: hidden;
   z-index: 3;
 }
