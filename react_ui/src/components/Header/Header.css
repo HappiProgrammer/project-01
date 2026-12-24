@@ -1,0 +1,43 @@
+.tv-header {
+    width: 100%;
+    height: 50vh;
+    position: relative;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+/* Wi-Fi and time container */
+.tv-status {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 8px 16px;
+
+    background: rgba(20, 25, 40, 0.55);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 50px;
+
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.wifi-icon.connected, .wifi-icon.disconnected {
+    color: #ffffff;
+}
+
+.tv-time {
+    letter-spacing: .3px;
+}
