@@ -86,10 +86,14 @@
 }
 
 @media (max-width: 600px) {
-  .recent {
-    padding: 20px 15px 35px;
-    margin-top: -20px;
-  }
+  
+.recent {
+  position: relative;
+  z-index: 3;
+  padding: 25px 45px 35px 125px;
+  margin-top: -220px;
+  color: #ffffff;
+}
 
   .recent__heading h2 {
     font-size: 18px;

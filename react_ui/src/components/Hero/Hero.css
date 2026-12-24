@@ -2,8 +2,8 @@
 .hero {
   position: relative;
   width: 100%;
-  height: 55vh;
-  min-height: 320px;
+  height: 70vh;
+  min-height: 480px;
   background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
   background-size: cover;
   background-position: center;
@@ -15,15 +15,16 @@
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(3, 12, 25, 0.12) 0%,
-    rgba(3, 12, 25, 0.08) 55%,
+    rgba(3, 12, 25, 0.08) 0%,
+    rgba(3, 12, 25, 0.12) 45%,
+    rgba(6, 26, 53, 0.75) 75%,
     #061a35 100%
   );
 }
 
 @media (max-width: 600px) {
   .hero {
-    height: 42vh;
-    min-height: 250px;
+    height: 65vh;
+    min-height: 420px;
   }
 }

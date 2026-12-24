@@ -21,7 +21,8 @@ body {
 
 .tv-interface__content {
   position: relative;
-  width: 100%;
-  min-height: 50vh;
-  background: #061a35;
+  z-index: 2;
+  min-height: 45vh;
+  background: transparent;
 }
+
