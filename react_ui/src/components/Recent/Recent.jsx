@@ -21,8 +21,8 @@ function Recent() {
   return (
     <section className="recent">
       <div className="recent__heading">
-        <h2>Recently Watched</h2>
-        <span>View all</span>
+        <h2 className="header">Recently Watched</h2>
+        <span className="span">View all</span>
       </div>
 
       <div className="recent__list">
@@ -33,10 +33,10 @@ function Recent() {
               alt={item.title}
               className="recent__image"
             />
-
+{/*
             <div className="recent__details">
               <h3>{item.title}</h3>
-            </div>
+            </div> */}
           </article>
         ))}
       </div>
