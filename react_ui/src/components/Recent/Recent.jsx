@@ -9,12 +9,12 @@ import seriesImage from "../../assets/images/recently-watched/series (1).jpg";
 import liveTvImage from "../../assets/images/recently-watched/live-tv.jpg";
 
 const recentItems = [
-  { id: 1, title: "Continue Watching", image: continueWatchingImage },
-  { id: 2, title: "Movies", image: moviesImage },
-  { id: 3, title: "Entertainment", image: entertainmentImage },
-  { id: 4, title: "Documentaries", image: documentariesImage },
-  { id: 5, title: "Series", image: seriesImage },
-  { id: 6, title: "Live TV", image: liveTvImage },
+  { id: 1, image: continueWatchingImage },
+  { id: 2, image: moviesImage },
+  { id: 3, image: entertainmentImage },
+  { id: 4, image: documentariesImage },
+  { id: 5, image: seriesImage },
+  { id: 6, image: liveTvImage },
 ];
 
 function Recent() {
