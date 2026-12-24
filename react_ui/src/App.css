@@ -20,6 +20,7 @@ body {
 }
 
 .tv-interface__content {
+  position: relative;
   width: 100%;
   min-height: 50vh;
   background: #061a35;
