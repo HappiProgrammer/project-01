@@ -12,14 +12,15 @@ body {
 }
 
 .tv-interface {
+  position: relative;
   width: 100%;
   min-height: 100vh;
   overflow: hidden;
-  background: #0754a5;
+  background: #061a35;
 }
 
 .tv-interface__content {
   width: 100%;
   min-height: 50vh;
-  background: #0754a5;
+  background: #061a35;
 }
