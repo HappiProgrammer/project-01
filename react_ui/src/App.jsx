@@ -8,7 +8,10 @@ function App() {
       <Header />
 
       <section className="tv-interface__content">
-        {/* Lower TV interface will be implemented here */}
+      {/* Sidebar */}
+      {/* Recent content */}
+      {/* Live and On-Demand */}
+      {/* Application launcher */}
       </section>
     </main>
   );

@@ -8,6 +8,7 @@
 body {
   font-family: Arial, sans-serif;
   background: #061a35;
+  color: #ffffff;
 }
 
 .tv-interface {
@@ -18,6 +19,7 @@ body {
 }
 
 .tv-interface__content {
+  width: 100%;
   min-height: 50vh;
   background: #0754a5;
 }
