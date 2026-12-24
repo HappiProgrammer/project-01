@@ -1,4 +1,5 @@
 import "./LiveContent.css";
+import sportsImage from "../../assets/images/netflix.jpg";
 
 const liveItems = [
   "Live TV",
