@@ -2,27 +2,30 @@
 .live-content {
   position: relative;
   width: 100%;
-  padding: 0 40px 0 125px;
+  padding: 0 25px 0 110px;
+  margin-top: 28px;
   color: #ffffff;
-  margin-top: 35px;
 }
 
 .live-content__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin-bottom: 12px;
 }
 
 .live-content__list {
   display: grid;
   grid-template-columns: repeat(13, minmax(0, 1fr));
-  gap: 8px;
+  gap: 7px;
+  width: 100%;
 }
 
 .live-content__card {
-  height: 75px;
   min-width: 0;
+  height: 75px;
   overflow: hidden;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.12);
+  border-radius: 7px;
 }
 
 .live-content__placeholder {
@@ -32,7 +35,8 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 4px;
-  font-size: 10px;
+  padding: 3px;
+  font-size: clamp(7px, 0.65vw, 10px);
+  overflow-wrap: anywhere;
   background: linear-gradient(145deg, #173c63, #0a1c34);
 }
