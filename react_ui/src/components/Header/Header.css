@@ -1,50 +1,51 @@
+
 .tv-header {
-    position: relative;
-    width: 100%;
-    height: 50vh;
-    min-height: 280px;
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  min-height: 280px;
 
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 
-    overflow: hidden;
+  overflow: hidden;
 }
 
-/* status indicator */
+/* Status indicator */
 .tv-header__status {
-    position: absolute;
-    top: 24px;
-    right: 32px;
+  position: absolute;
+  top: 24px;
+  right: 32px;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
 
-    padding: 9px 16px;
+  padding: 9px 16px;
 
-    color: #ffffff;
-    background: rgba(12, 18, 32, .72);
+  color: #ffffff;
+  background: rgba(12, 18, 32, 0.72);
 
-    border: 1px solid rgba(255, 255, 2555, .16);
-    border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50px;
 
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 
-    box-shadow: 0 4px 15px rgba(0, 0, 0, .15);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
 
-    z-index: 2;
+  z-index: 2;
 }
 
 .tv-header__wifi {
-    flex-shrink: 0;
+  flex-shrink: 0;
 }
 
 .tv-header__time {
-    font-size: 14px;
-    font-weight: 500;
-    letter-spacing: .4px;
-    font-variant-numeric: tabular-nums;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  font-variant-numeric: tabular-nums;
 }
